@@ -54,7 +54,7 @@ export default function Faq() {
           <div className="text-center mt-12">
             <p className="text-[15px] text-slate mb-5">
               Still have questions? Our team will walk you through everything in a
-              30-minute live demo.
+              15-minute live demo.
             </p>
             <a
               href="https://calendly.com/adam-childwise/30min"

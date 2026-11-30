@@ -7,7 +7,7 @@ import DemoHeroMedia from "@/components/DemoHeroMedia";
 export const metadata: Metadata = {
   title: "Book a Live Demo",
   description:
-    "See ChildWise in action — book a 30-minute live demo. Auto staff scheduling, built-in training, AI observations, and enrollment forecasting for childcare centers.",
+    "See ChildWise in action — book a 15-minute live demo. Auto staff scheduling, built-in training, AI observations, and enrollment forecasting for childcare centers.",
   alternates: { canonical: "/demo" },
 };
 
@@ -226,7 +226,7 @@ export default function DemoPage() {
         {/* ───────────────────── 2. WHAT YOU'LL SEE ───────────────────── */}
         <section className="mt-24 max-w-[640px] mx-auto text-center">
           <h2 className="font-heading text-[clamp(26px,3vw,36px)] font-semibold text-white leading-[1.15] tracking-tight">
-            What you&apos;ll see in 30 minutes
+            What you&apos;ll see in 15 minutes
           </h2>
           <ul className="flex flex-col gap-3 mt-7 text-left">
             {WALKTHROUGH.map((item) => (
