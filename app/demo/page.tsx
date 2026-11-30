@@ -24,7 +24,7 @@ const OPERATOR_PHOTO_SRC = ""; // e.g. "/demo/adam-grass.jpg"
 
 const PROOF_POINTS = [
   "Enrollment and paperwork, handled.",
-  "Every teacher's training included.",
+  "AI-powered observations.",
   "AI that already knows your program.",
 ];
 
