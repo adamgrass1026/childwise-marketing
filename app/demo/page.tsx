@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import DemoCalendly from "@/components/DemoCalendly";
 import DemoHeroMedia from "@/components/DemoHeroMedia";
+import GuidedDemoFrame from "@/components/GuidedDemoFrame";
 
 export const metadata: Metadata = {
   title: "Book a Live Demo",
@@ -128,6 +129,21 @@ export default function DemoPage() {
             ))}
           </ul>
         </div>
+
+        {/* ───────────────────── GUIDED DEMO ───────────────────── */}
+        <section className="mt-16 lg:mt-20">
+          <h2 className="font-heading text-[clamp(28px,3.5vw,42px)] font-semibold text-white leading-[1.12] tracking-tight text-center">
+            Try ChildWise yourself
+          </h2>
+          <p className="text-[16px] text-white/70 text-center mt-3">
+            Click through a director&apos;s morning. Sample data, nothing to install.
+          </p>
+          {/* Breakout: wider than the text column so the schedule grid fits
+              without sliding sideways inside the frame. */}
+          <div className="mt-8 lg:relative lg:left-1/2 lg:-translate-x-1/2 lg:w-[min(1340px,calc(100vw-48px))]">
+            <GuidedDemoFrame />
+          </div>
+        </section>
 
         {/* ───────────────────── 1. PRODUCT VISUALS ───────────────────── */}
         <section id="product-proof" className="mt-16 lg:mt-20" style={{ scrollMarginTop: "24px" }}>
@@ -286,7 +302,7 @@ export default function DemoPage() {
               (which made the hero button land short of #book). */}
           {/* min-height desktop-only: mobile card is capped at 800px, so a
               904px floor would reopen the dead space there. */}
-          <div className="mt-8 sm:min-h-[904px]">
+          <div className="mt-8 sm:min-h-[980px]">
             <DemoCalendly />
           </div>
         </section>
