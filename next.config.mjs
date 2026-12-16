@@ -5,6 +5,11 @@ const nextConfig = {
   async headers() {
     return [
       {
+        // The guided demo is an embedded asset on /demo, not a landing page.
+        source: "/guided-demo.html",
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
+      {
         source: "/(.*)",
         headers: [
           {

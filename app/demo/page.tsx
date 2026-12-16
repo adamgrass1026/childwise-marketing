@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import DemoCalendly from "@/components/DemoCalendly";
 import DemoHeroMedia from "@/components/DemoHeroMedia";
+import GuidedDemoFrame from "@/components/GuidedDemoFrame";
 
 export const metadata: Metadata = {
   title: "Book a Live Demo",
@@ -128,6 +129,19 @@ export default function DemoPage() {
             ))}
           </ul>
         </div>
+
+        {/* ───────────────────── GUIDED DEMO ───────────────────── */}
+        <section className="mt-16 lg:mt-20">
+          <h2 className="font-heading text-[clamp(28px,3.5vw,42px)] font-semibold text-white leading-[1.12] tracking-tight text-center">
+            Try ChildWise yourself
+          </h2>
+          <p className="text-[16px] text-white/70 text-center mt-3">
+            Click through a director&apos;s morning. Sample data, nothing to install.
+          </p>
+          <div className="mt-8">
+            <GuidedDemoFrame />
+          </div>
+        </section>
 
         {/* ───────────────────── 1. PRODUCT VISUALS ───────────────────── */}
         <section id="product-proof" className="mt-16 lg:mt-20" style={{ scrollMarginTop: "24px" }}>
