@@ -31,33 +31,10 @@ export default function GuidedDemoFrame() {
       | null;
     if (!win) return;
 
-    win.Element.prototype.scrollIntoView = function (arg?: boolean | ScrollIntoViewOptions) {
-      const opts = typeof arg === "object" && arg ? arg : {};
-      const behavior = (opts.behavior as ScrollBehavior) ?? "auto";
-      const block = opts.block ?? "start";
-      const er = (this as Element).getBoundingClientRect();
-
-      // nearest scrollable ancestor inside the demo document
-      let p = (this as Element).parentElement;
-      while (p && !(p.scrollHeight > p.clientHeight + 2 && ["auto", "scroll"].includes(win.getComputedStyle(p).overflowY))) {
-        p = p.parentElement;
-      }
-      if (p) {
-        const pr = p.getBoundingClientRect();
-        if (block === "nearest" && er.top >= pr.top && er.bottom <= pr.bottom) return;
-        let top = p.scrollTop + (er.top - pr.top);
-        if (block === "center") top -= (p.clientHeight - er.height) / 2;
-        else if (block === "nearest" && er.top >= pr.top) top = p.scrollTop + (er.bottom - pr.bottom);
-        p.scrollTo({ top, behavior });
-        return;
-      }
-      // otherwise scroll the iframe's own window — never the parent page
-      if (block === "nearest" && er.top >= 0 && er.bottom <= win.innerHeight) return;
-      let top = win.scrollY + er.top;
-      if (block === "center") top -= (win.innerHeight - er.height) / 2;
-      else if (block === "nearest" && er.top >= 0) top = win.scrollY + er.bottom - win.innerHeight;
-      win.scrollTo({ top, behavior });
-    };
+    // Ruled by Adam 12/16: clicking a stop or feature must not move ANY
+    // scroll position — not the page, not the frame. The demo's own
+    // auto-scroll calls become no-ops; visitors scroll the frame themselves.
+    win.Element.prototype.scrollIntoView = function () {};
 
     const origFocus = win.HTMLElement.prototype.focus;
     win.HTMLElement.prototype.focus = function (o?: FocusOptions) {
