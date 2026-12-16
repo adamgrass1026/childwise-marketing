@@ -21,22 +21,44 @@ export default function GuidedDemoFrame() {
   }, []);
 
   // Same-origin scrollIntoView/focus calls inside the iframe propagate to
-  // this page and yank it around on every in-demo click. The demo file is
-  // served byte-for-byte, so instead we scope those calls to the frame at
-  // runtime: focus gets preventScroll, and scrollIntoView keeps the demo's
-  // own internal scrolling but pins this page's scroll position.
+  // this page and yank it around on in-demo clicks (Safari keeps animating
+  // even if we restore the position afterward). The demo file is served
+  // byte-for-byte, so instead we replace both calls inside the frame with
+  // versions that only ever scroll the frame's own content — never the page.
   const containScrolling = () => {
     const win = ref.current?.contentWindow as
       | (Window & { Element: typeof Element; HTMLElement: typeof HTMLElement })
       | null;
     if (!win) return;
-    const origScroll = win.Element.prototype.scrollIntoView;
-    win.Element.prototype.scrollIntoView = function (opts?: boolean | ScrollIntoViewOptions) {
-      const x = window.scrollX;
-      const y = window.scrollY;
-      origScroll.call(this, opts as ScrollIntoViewOptions);
-      window.scrollTo(x, y); // cancel any parent-page scroll the call started
+
+    win.Element.prototype.scrollIntoView = function (arg?: boolean | ScrollIntoViewOptions) {
+      const opts = typeof arg === "object" && arg ? arg : {};
+      const behavior = (opts.behavior as ScrollBehavior) ?? "auto";
+      const block = opts.block ?? "start";
+      const er = (this as Element).getBoundingClientRect();
+
+      // nearest scrollable ancestor inside the demo document
+      let p = (this as Element).parentElement;
+      while (p && !(p.scrollHeight > p.clientHeight + 2 && ["auto", "scroll"].includes(win.getComputedStyle(p).overflowY))) {
+        p = p.parentElement;
+      }
+      if (p) {
+        const pr = p.getBoundingClientRect();
+        if (block === "nearest" && er.top >= pr.top && er.bottom <= pr.bottom) return;
+        let top = p.scrollTop + (er.top - pr.top);
+        if (block === "center") top -= (p.clientHeight - er.height) / 2;
+        else if (block === "nearest" && er.top >= pr.top) top = p.scrollTop + (er.bottom - pr.bottom);
+        p.scrollTo({ top, behavior });
+        return;
+      }
+      // otherwise scroll the iframe's own window — never the parent page
+      if (block === "nearest" && er.top >= 0 && er.bottom <= win.innerHeight) return;
+      let top = win.scrollY + er.top;
+      if (block === "center") top -= (win.innerHeight - er.height) / 2;
+      else if (block === "nearest" && er.top >= 0) top = win.scrollY + er.bottom - win.innerHeight;
+      win.scrollTo({ top, behavior });
     };
+
     const origFocus = win.HTMLElement.prototype.focus;
     win.HTMLElement.prototype.focus = function (o?: FocusOptions) {
       origFocus.call(this, { preventScroll: true, ...o });
