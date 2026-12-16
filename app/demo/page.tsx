@@ -138,7 +138,9 @@ export default function DemoPage() {
           <p className="text-[16px] text-white/70 text-center mt-3">
             Click through a director&apos;s morning. Sample data, nothing to install.
           </p>
-          <div className="mt-8">
+          {/* Breakout: wider than the text column so the schedule grid fits
+              without sliding sideways inside the frame. */}
+          <div className="mt-8 lg:relative lg:left-1/2 lg:-translate-x-1/2 lg:w-[min(1340px,calc(100vw-48px))]">
             <GuidedDemoFrame />
           </div>
         </section>
@@ -300,7 +302,7 @@ export default function DemoPage() {
               (which made the hero button land short of #book). */}
           {/* min-height desktop-only: mobile card is capped at 800px, so a
               904px floor would reopen the dead space there. */}
-          <div className="mt-8 sm:min-h-[904px]">
+          <div className="mt-8 sm:min-h-[980px]">
             <DemoCalendly />
           </div>
         </section>
