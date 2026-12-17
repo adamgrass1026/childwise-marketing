@@ -8,7 +8,7 @@ const features = [
   { icon: "🚨", title: "Incident Reporting", desc: "Digital reports with photos, parent notifications, and a full audit trail for inspectors." },
   { icon: "👥", title: "Ratio Management", desc: "Real-time ratio monitoring with alerts before any classroom goes out of compliance." },
   { icon: "📊", title: "Reports & Analytics", desc: "Director dashboards, licensing reports, and financial summaries ready in seconds." },
-  { icon: "🔒", title: "HIPAA-Compliant Security", desc: "End-to-end encryption, role-based access, and SOC 2 compliance protecting every child record." },
+  { icon: "🔒", title: "Security Built In", desc: "Encryption in transit and at rest, role-based access, and audit logging protecting every child record." },
 ];
 
 export default function StandardFeatures() {

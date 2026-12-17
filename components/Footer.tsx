@@ -32,7 +32,7 @@ const footerColumns = [
       { label: "Blog", href: "#" },
       { label: "Careers", href: "#" },
       { label: "Contact", href: "https://app.childwisesoftware.com/login" },
-      { label: "Security & HIPAA", href: "#" },
+      { label: "Security", href: "#" },
       { label: "ChildWise Learning ↗", href: "https://childwiselearning.com" },
     ],
   },
@@ -121,7 +121,7 @@ export default function Footer() {
             <Link href="/payment-fees" className="text-xs text-white/30 no-underline hover:text-white/60">
               Payment Fees
             </Link>
-            {["HIPAA", "Security"].map((link) => (
+            {["Security"].map((link) => (
               <a key={link} href="#" className="text-xs text-white/30 no-underline hover:text-white/60">
                 {link}
               </a>
