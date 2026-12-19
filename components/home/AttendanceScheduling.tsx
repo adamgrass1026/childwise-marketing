@@ -17,7 +17,7 @@ export default function AttendanceScheduling() {
         </p>
         <ul className="mt-[18px] list-none p-0">
           {[
-            "Zero admin data entry",
+            "No manual attendance entry for admins",
             "Teachers see their rooms and their own week on their phone",
             "The room schedule and center-wide staff hours can be printed",
           ].map((b) => (

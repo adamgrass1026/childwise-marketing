@@ -17,7 +17,7 @@ const items = [
   },
   {
     title: "Attendance",
-    body: "Parents submit attendance times, or ChildWise predicts them. No data entry for admins.",
+    body: "Parents submit attendance times, or ChildWise predicts them. No manual attendance entry for admins.",
   },
   {
     title: "AI observations",
@@ -41,7 +41,7 @@ const items = [
   },
   {
     title: "Ratio monitoring",
-    body: "Watches classroom ratios and alerts before a room goes out of ratio.",
+    body: "Watches classroom ratios through the day and flags rooms that are short.",
   },
   {
     title: "Reports and analytics",

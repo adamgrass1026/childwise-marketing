@@ -2,7 +2,7 @@ const steps = [
   {
     num: 1,
     title: "Attendance comes in",
-    body: "Parents submit their children's attendance times, or ChildWise predicts them. There is no data entry for admins.",
+    body: "Parents submit their children's attendance times, or ChildWise predicts them. No manual attendance entry for admins.",
   },
   {
     num: 2,

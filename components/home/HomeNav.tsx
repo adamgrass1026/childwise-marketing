@@ -26,7 +26,7 @@ export default function HomeNav() {
           <a href="#teachers" className="no-underline text-inherit hidden min-[901px]:inline">
             Teachers
           </a>
-          <a href="#families" className="no-underline text-inherit hidden min-[901px]:inline">
+          <a href="#teachers" className="no-underline text-inherit hidden min-[901px]:inline">
             Families
           </a>
           <a

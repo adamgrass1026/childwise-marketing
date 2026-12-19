@@ -6,7 +6,7 @@ export default function CloseBand() {
           See the workflow in your own center.
         </h2>
         <p className="text-lg text-[#d5e4ef] mb-[26px]">
-          Book a 15-minute demo with Adam.
+          Book a 15-minute demo with our team.
         </p>
         <a
           href="/demo#book"
