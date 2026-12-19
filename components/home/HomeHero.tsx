@@ -2,7 +2,13 @@ import Image from "next/image";
 
 export default function HomeHero() {
   return (
-    <section className="max-w-[1440px] mx-auto px-[72px] pt-[78px] pb-10 grid grid-cols-[1.28fr_.72fr] gap-10 items-center max-[900px]:grid-cols-1 max-[900px]:px-6 max-[900px]:pt-12">
+    <section
+      className="max-w-[1440px] mx-auto px-[72px] pt-[78px] pb-10 grid grid-cols-[1fr_1.05fr] gap-12 items-center max-[900px]:grid-cols-1 max-[900px]:px-6 max-[900px]:pt-12"
+      style={{
+        background:
+          "radial-gradient(900px 520px at 78% 30%, #F0F7FC 0%, rgba(240,247,252,0) 70%)",
+      }}
+    >
       <div>
         <div className="font-bold text-[15px] tracking-[.16em] text-primary mb-[18px]">
           OUR COMPLETE CHILDCARE MANAGEMENT SYSTEM (CMS)
@@ -44,7 +50,7 @@ export default function HomeHero() {
         width={1502}
         height={971}
         priority
-        className="w-full h-auto rounded-[18px] border border-[#e4eef6] shadow-[0_24px_60px_rgba(13,27,42,.14)]"
+        className="w-full h-auto rounded-[18px] border border-[#e4eef6] shadow-[0_24px_60px_rgba(13,27,42,.14)] min-[1280px]:w-[calc(100%+72px)] min-[1280px]:max-w-none"
       />
     </section>
   );

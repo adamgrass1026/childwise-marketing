@@ -2,7 +2,8 @@ import Image from "next/image";
 
 export default function AttendanceScheduling() {
   return (
-    <section className="max-w-[1440px] mx-auto px-[72px] py-16 grid grid-cols-[.9fr_1.1fr] gap-12 items-center max-[900px]:grid-cols-1 max-[900px]:px-6 max-[900px]:py-12">
+    <section className="bg-white">
+      <div className="max-w-[1440px] mx-auto px-[72px] py-16 grid grid-cols-[.9fr_1.1fr] gap-12 items-center max-[900px]:grid-cols-1 max-[900px]:px-6 max-[900px]:py-12">
       <div>
         <div className="font-bold text-sm tracking-[.14em] text-primary mb-3">
           ATTENDANCE AND SCHEDULING
@@ -45,6 +46,7 @@ export default function AttendanceScheduling() {
           height={1584}
           className="h-[460px] w-auto rounded-[22px] border border-[#e4eef6] shadow-[0_18px_44px_rgba(13,27,42,.14)]"
         />
+      </div>
       </div>
     </section>
   );
