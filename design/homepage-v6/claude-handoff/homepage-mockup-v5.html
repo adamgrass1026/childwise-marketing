@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChildWise homepage mockup</title>
+<style>
+@font-face{font-family:'Sora';src:url('file:///usr/share/fonts/truetype/sand-box/google/Sora/Sora-VariableFont_wght.ttf');font-weight:100 800}
+@font-face{font-family:'DM Sans';src:url('file:///usr/share/fonts/truetype/sand-box/google/DM Sans/DMSans-VariableFont_opsz,wght.ttf');font-weight:100 1000}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;background:#fafcfe;color:#0D1B2A;font-family:'DM Sans',sans-serif}
+.note{background:#0D1B2A;color:#fff;text-align:center;font-size:15px;letter-spacing:.04em;padding:10px 0}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 72px;background:#fff;border-bottom:1px solid #e6eef5}
+nav img{height:42px}
+.links{display:flex;gap:32px;align-items:center;font-size:16px;color:#0D1B2A}
+.links a{color:inherit;text-decoration:none}
+.btn{background:#0ABFBC;color:#0D1B2A;font-family:'Sora';font-weight:700;font-size:16px;padding:14px 22px;border-radius:999px;text-decoration:none;display:inline-block}
+.hero{padding:78px 72px 40px;display:grid;grid-template-columns:1.28fr .72fr;gap:40px;align-items:center}
+.eyebrow{font-weight:700;font-size:15px;letter-spacing:.16em;color:#1B6CA8;margin-bottom:18px}
+h1{font-family:'Sora';font-weight:700;font-size:52px;line-height:1.12;letter-spacing:-.03em}
+h1 .line{white-space:nowrap;display:block}
+h1 span{color:#1B6CA8}
+.lead{margin-top:22px;font-size:21px;line-height:1.5;color:#243447;max-width:620px}
+.actions{margin-top:30px;display:flex;gap:16px;align-items:center}
+.ghost{font-family:'Sora';font-weight:600;font-size:16px;color:#1B6CA8;text-decoration:none}
+.signin{font-family:'Sora';font-weight:600;font-size:16px;color:#1B6CA8;text-decoration:none}
+.tagline{font-family:'Sora';font-weight:600;font-size:22px;line-height:1.35;color:#0D1B2A;margin-bottom:16px}
+.tagline span{color:#1B6CA8}
+.workflow-line{font-family:'Sora';font-weight:600;font-size:24px;line-height:1.35;color:#1B6CA8;margin-top:18px}
+.hero img.shot{width:100%;border-radius:18px;box-shadow:0 24px 60px rgba(13,27,42,.14);border:1px solid #e4eef6}
+.flow{margin:28px 72px 20px;background:#fff;border:1px solid #e4eef6;border-radius:24px;padding:36px 36px 32px}
+.flow h2{font-family:'Sora';font-size:28px;margin-bottom:8px}
+.flow p.sub{color:#3d4f63;font-size:17px;margin-bottom:26px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{background:#F0F7FC;border-radius:18px;padding:22px 20px 24px;position:relative}
+.num{width:34px;height:34px;border-radius:50%;background:#1B6CA8;color:#fff;font-family:'Sora';font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.step h3{font-family:'Sora';font-size:20px;line-height:1.25;margin-bottom:8px}
+.step p{font-size:16px;line-height:1.45;color:#2c3d50}
+.section{padding:64px 72px;display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.section.alt{background:#F0F7FC}
+.section.flip{grid-template-columns:1.1fr .9fr}
+.kicker{font-weight:700;font-size:14px;letter-spacing:.14em;color:#1B6CA8;margin-bottom:12px}
+h2.big{font-family:'Sora';font-size:38px;line-height:1.15;letter-spacing:-.02em;margin-bottom:16px}
+.body{font-size:18px;line-height:1.55;color:#2c3d50}
+ul{margin-top:18px;padding-left:0;list-style:none}
+li{font-size:17px;line-height:1.45;padding:8px 0 8px 28px;position:relative;color:#243447}
+li:before{content:"";position:absolute;left:0;top:14px;width:12px;height:12px;border-radius:50%;background:#22C58B}
+.shot{width:100%;border-radius:16px;box-shadow:0 18px 44px rgba(13,27,42,.12);border:1px solid #e4eef6}
+.phones{display:flex;gap:18px;justify-content:center;align-items:flex-end}
+.phones img{height:460px;width:auto;border-radius:22px;box-shadow:0 18px 44px rgba(13,27,42,.14);border:1px solid #e4eef6}
+.cards{padding:20px 72px 70px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e4eef6;border-radius:18px;padding:26px 24px}
+.card h3{font-family:'Sora';font-size:20px;margin-bottom:8px}
+.card p{font-size:16px;line-height:1.5;color:#2c3d50}
+.close{background:#0D1B2A;color:#fff;padding:64px 72px;text-align:center}
+.close h2{font-family:'Sora';font-size:40px;margin-bottom:14px}
+.close p{font-size:18px;color:#d5e4ef;margin-bottom:26px}
+footer{padding:22px 72px;font-size:14px;color:#5b6b7c;display:flex;justify-content:space-between}
+
+.included{padding:18px 72px 36px}
+.included .head{margin-bottom:22px}
+.included h2{font-family:'Sora';font-size:32px;line-height:1.2;letter-spacing:-.02em;margin-bottom:8px}
+.included .sub{color:#3d4f63;font-size:18px;line-height:1.45;max-width:980px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.item{background:#fff;border:1px solid #e4eef6;border-radius:16px;padding:20px 18px 18px}
+.item h3{font-family:'Sora';font-size:18px;line-height:1.25;margin-bottom:6px}
+.item p{font-size:15px;line-height:1.4;color:#2c3d50}
+</style>
+</head>
+<body>
+<div class="note">MOCKUP FOR REVIEW · Not live · childwisesoftware.com is unchanged</div>
+<nav>
+  <img src="img/logo.png" alt="ChildWise">
+  <div class="links">
+    <a>The workflow</a>
+    <a>What's included</a>
+    <a>Teachers</a>
+    <a>Families</a>
+    <a class="signin" href="https://app.childwisesoftware.com/login">Sign in</a>
+    <a class="btn" href="https://calendly.com/adam-childwise/30min">Book a 15-minute demo</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div>
+    <div class="eyebrow">OUR COMPLETE CHILDCARE MANAGEMENT SYSTEM (CMS)</div>
+    <h1><span class="line" style="color:#0D1B2A">It's more than software.</span><span class="line" style="color:#1B6CA8">Meet your assistant director.</span></h1>
+    <p class="workflow-line">The center's day, in one connected workflow.</p>
+    <p class="lead">Attendance, next week's staff schedule, teacher observations, and family updates move through the same system. Built by a center owner, and used in his own centers.</p>
+    <div class="actions">
+      <a class="btn" href="https://calendly.com/adam-childwise/30min">Book a 15-minute demo</a>
+      <a class="ghost">See the workflow</a>
+    </div>
+  </div>
+  <img class="shot" src="img/schedule-room-week.png" alt="ChildWise room week with children's attendance times and staff shifts">
+</section>
+
+<section class="flow">
+  <h2>How the work moves through ChildWise</h2>
+  <p class="sub">Each step hands off to the next, inside one system.</p>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><h3>Attendance comes in</h3><p>Parents submit their children's attendance times, or ChildWise predicts them. There is no data entry for admins.</p></div>
+    <div class="step"><div class="num">2</div><h3>The schedule is built</h3><p>From those times, ChildWise builds next week's staff schedule, within ratio, qualification, and overtime rules.</p></div>
+    <div class="step"><div class="num">3</div><h3>Teachers review observations</h3><p>Observations are drafted for the teacher to review and approve, mapped to state standards.</p></div>
+    <div class="step"><div class="num">4</div><h3>Families get the update</h3><p>Once a teacher approves an observation, families receive an update about their child's day.</p></div>
+  </div>
+</section>
+
+
+<section class="included">
+  <div class="head">
+    <div class="kicker">COMPLETE CHILDCARE MANAGEMENT SYSTEM (CMS)</div>
+    <h2>One system for the whole center.</h2>
+    <p class="sub">The daily workflow sits inside a complete childcare management system, with billing, the AI staff assistant, predictive enrollment, and the rest of the center's records in the same place.</p>
+  </div>
+  <div class="grid">
+    <div class="item"><h3>Billing and invoicing</h3><p>Automated tuition, subsidy management, and invoicing.</p></div>
+    <div class="item"><h3>AI staff assistant</h3><p>Staff can ask a question and get an answer in the same system.</p></div>
+    <div class="item"><h3>Predictive enrollment</h3><p>Forecasts when spots will open, and matches waitlisted families to those openings.</p></div>
+    <div class="item"><h3>Staff scheduling</h3><p>Builds next week's staff schedule from attendance, within ratio, qualification, and overtime rules.</p></div>
+    <div class="item"><h3>Attendance</h3><p>Parents submit attendance times, or ChildWise predicts them. No data entry for admins.</p></div>
+    <div class="item"><h3>AI observations</h3><p>Drafted for the teacher to review and approve, mapped to state standards.</p></div>
+    <div class="item"><h3>Enrollment intake</h3><p>When a waitlisted family accepts a spot, intake forms, the document checklist, and the start-date timeline go out together.</p></div>
+    <div class="item"><h3>Child and family records</h3><p>Profiles, medical records, authorized pickups, and family communication.</p></div>
+    <div class="item"><h3>Parent messaging</h3><p>Messages, daily reports, photos, and emergency alerts, in the app or a browser link.</p></div>
+    <div class="item"><h3>Incident reporting</h3><p>Digital incident reports with photos and parent notifications.</p></div>
+    <div class="item"><h3>Ratio monitoring</h3><p>Watches classroom ratios and alerts before a room goes out of ratio.</p></div>
+    <div class="item"><h3>Reports and analytics</h3><p>Director dashboards, attendance reports, and financial summaries.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div>
+    <div class="kicker">ATTENDANCE AND SCHEDULING</div>
+    <h2 class="big">The week's attendance feeds next week's staff schedule.</h2>
+    <p class="body">Parents set usual hours, or change them week by week, in the parent app or a browser link. ChildWise uses those times to build the staff schedule for the week ahead. Directors review and confirm it.</p>
+    <ul>
+      <li>Zero admin data entry</li>
+      <li>Teachers see their rooms and their own week on their phone</li>
+      <li>The room schedule and center-wide staff hours can be printed</li>
+    </ul>
+  </div>
+  <div class="phones">
+    <img src="img/parent-usual-hours.png" alt="Parent app usual hours">
+    <img src="img/teacher-schedule-mobile.png" alt="Teacher schedule on a phone">
+  </div>
+</section>
+
+<section class="section alt flip">
+  <img class="shot" src="img/observations-review-drafts.png" alt="Teacher reviewing drafted observations">
+  <div>
+    <div class="kicker">FOR TEACHERS</div>
+    <h2 class="big">Observations are drafted, and the teacher decides.</h2>
+    <p class="body">A photo or a quick voice note becomes a draft observation. The teacher reviews it, edits it, and approves it before it is saved or shared. Drafts are mapped to state standards.</p>
+    <ul>
+      <li>The teacher reviews and approves every draft</li>
+      <li>Approved observations can be shared with families</li>
+      <li>Families receive updates about each child's day</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cards">
+  <div class="card"><h3>Enrollment stays in the same system</h3><p>When a waitlisted family accepts a spot, ChildWise sends the intake form, document checklist, and start-date timeline, and tracks which forms are still missing.</p></div>
+  <div class="card"><h3>Child and family records</h3><p>Profiles, authorized pickups, and family communication sit with the attendance, schedule, and observation records.</p></div>
+  <div class="card"><h3>Parent messaging</h3><p>Families use the app or a browser link for messages, daily reports, and photos, alongside the updates that follow a teacher's approved observation.</p></div>
+</section>
+
+<section class="close">
+  <h2>See the workflow in your own center.</h2>
+  <p>Book a 15-minute demo with Adam.</p>
+  <a class="btn" href="https://calendly.com/adam-childwise/30min">Book a 15-minute demo</a>
+</section>
+<footer>
+  <span>ChildWise · our complete childcare management system (CMS)</span>
+  <span>Sign in goes to app.childwisesoftware.com/login · Mockup only</span>
+</footer>
+</body>
+</html>
