@@ -1,4 +1,4 @@
-import Image from "next/image";
+import HeroShowcase from "./HeroShowcase";
 
 export default function HomeHero() {
   return (
@@ -44,14 +44,7 @@ export default function HomeHero() {
           </a>
         </div>
       </div>
-      <Image
-        src="/images/schedule-room-week-nosidebar.png"
-        alt="ChildWise room week with children's attendance times and staff shifts"
-        width={1502}
-        height={971}
-        priority
-        className="w-full h-auto rounded-[18px] border border-[#e4eef6] shadow-[0_24px_60px_rgba(13,27,42,.14)] min-[1280px]:w-[calc(100%+72px)] min-[1280px]:max-w-none"
-      />
+      <HeroShowcase />
     </section>
   );
 }

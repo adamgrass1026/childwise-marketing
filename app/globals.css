@@ -70,3 +70,12 @@ body {
   from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: translateY(0); }
 }
+
+/* Hero showcase: progress line fills over the 5s dwell */
+@keyframes showcase-fill {
+  from { width: 0; }
+  to { width: 100%; }
+}
+.showcase-progress {
+  animation: showcase-fill 5s linear forwards;
+}
