@@ -22,12 +22,6 @@ const VIEWS = [
     src: "/images/staff-assistant-answer-nosidebar.png",
     alt: "Staff assistant answering a licensing question",
   },
-  {
-    key: "enrollment",
-    label: "Enrollment",
-    src: "/images/enrollment-overview-nosidebar.png",
-    alt: "Enrollment overview with room capacity and projections",
-  },
 ];
 
 const DWELL_MS = 5000;

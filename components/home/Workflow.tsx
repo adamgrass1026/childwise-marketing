@@ -1,3 +1,5 @@
+import FadeIn from "./FadeIn";
+
 const steps = [
   {
     num: 1,
@@ -32,9 +34,10 @@ export default function Workflow() {
           Each step hands off to the next, inside one system.
         </p>
         <div className="grid grid-cols-4 gap-4 max-[900px]:grid-cols-2 max-[560px]:grid-cols-1">
-          {steps.map((s) => (
-            <div
+          {steps.map((s, i) => (
+            <FadeIn
               key={s.num}
+              delay={i * 90}
               className="bg-page-bg rounded-[18px] pt-[22px] px-5 pb-6"
             >
               <div className="w-[34px] h-[34px] rounded-full bg-primary text-white font-heading font-bold flex items-center justify-center mb-3.5">
@@ -44,7 +47,7 @@ export default function Workflow() {
                 {s.title}
               </h3>
               <p className="text-base leading-[1.45] text-[#2c3d50]">{s.body}</p>
-            </div>
+            </FadeIn>
           ))}
         </div>
       </div>

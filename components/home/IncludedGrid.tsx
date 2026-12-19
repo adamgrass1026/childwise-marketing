@@ -1,3 +1,5 @@
+import FadeIn from "./FadeIn";
+
 const items = [
   {
     title: "Billing and invoicing",
@@ -51,8 +53,9 @@ const items = [
 
 export default function IncludedGrid() {
   return (
-    <section id="included" className="max-w-[1440px] mx-auto px-[72px] pt-[18px] pb-9 max-[900px]:px-6">
-      <div className="mb-[22px]">
+    <section id="included" className="bg-mist">
+      <div className="max-w-[1440px] mx-auto px-[72px] pt-10 pb-12 max-[900px]:px-6">
+      <FadeIn className="mb-[22px]">
         <div className="font-bold text-sm tracking-[.14em] text-primary mb-3">
           COMPLETE CHILDCARE MANAGEMENT SYSTEM (CMS)
         </div>
@@ -64,19 +67,21 @@ export default function IncludedGrid() {
           system, with billing, the AI staff assistant, predictive enrollment,
           and the rest of the center&apos;s records in the same place.
         </p>
-      </div>
+      </FadeIn>
       <div className="grid grid-cols-4 gap-3.5 max-[900px]:grid-cols-2 max-[560px]:grid-cols-1">
-        {items.map((it) => (
-          <div
+        {items.map((it, i) => (
+          <FadeIn
             key={it.title}
+            delay={i * 40}
             className="bg-white border border-[#e4eef6] rounded-2xl pt-5 px-[18px] pb-[18px]"
           >
             <h3 className="font-heading font-bold text-lg leading-[1.25] mb-1.5">
               {it.title}
             </h3>
             <p className="text-[15px] leading-[1.4] text-[#2c3d50]">{it.body}</p>
-          </div>
+          </FadeIn>
         ))}
+      </div>
       </div>
     </section>
   );

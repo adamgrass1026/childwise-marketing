@@ -1,17 +1,20 @@
 import Image from "next/image";
+import FadeIn from "./FadeIn";
 
 export default function TeachersSection() {
   return (
     <section id="teachers" className="bg-page-bg">
       <div className="max-w-[1440px] mx-auto px-[72px] py-16 grid grid-cols-[1.1fr_.9fr] gap-12 items-center max-[900px]:grid-cols-1 max-[900px]:px-6 max-[900px]:py-12">
-        <Image
-          src="/images/observations-review-drafts-nosidebar.png"
-          alt="Teacher reviewing drafted observations"
-          width={1502}
-          height={971}
-          className="w-full h-auto rounded-2xl border border-[#e4eef6] shadow-[0_18px_44px_rgba(13,27,42,.12)] max-[900px]:order-2"
-        />
-        <div className="max-[900px]:order-1">
+        <FadeIn className="max-[900px]:order-2">
+          <Image
+            src="/images/observations-review-drafts-nosidebar.png"
+            alt="Teacher reviewing drafted observations"
+            width={1502}
+            height={971}
+            className="w-full h-auto rounded-2xl border border-[#e4eef6] shadow-[0_18px_44px_rgba(13,27,42,.12)]"
+          />
+        </FadeIn>
+        <FadeIn delay={120} className="max-[900px]:order-1">
           <div className="font-bold text-sm tracking-[.14em] text-primary mb-3">
             FOR TEACHERS
           </div>
@@ -37,7 +40,7 @@ export default function TeachersSection() {
               </li>
             ))}
           </ul>
-        </div>
+        </FadeIn>
       </div>
     </section>
   );

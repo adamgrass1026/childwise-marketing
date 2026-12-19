@@ -1,10 +1,11 @@
 import Image from "next/image";
+import FadeIn from "./FadeIn";
 
 export default function AttendanceScheduling() {
   return (
     <section className="bg-white">
       <div className="max-w-[1440px] mx-auto px-[72px] py-16 grid grid-cols-[.9fr_1.1fr] gap-12 items-center max-[900px]:grid-cols-1 max-[900px]:px-6 max-[900px]:py-12">
-      <div>
+      <FadeIn>
         <div className="font-bold text-sm tracking-[.14em] text-primary mb-3">
           ATTENDANCE AND SCHEDULING
         </div>
@@ -30,8 +31,11 @@ export default function AttendanceScheduling() {
             </li>
           ))}
         </ul>
-      </div>
-      <div className="flex gap-[18px] justify-center items-end max-[900px]:flex-col max-[900px]:items-center">
+      </FadeIn>
+      <FadeIn
+        delay={120}
+        className="flex gap-[18px] justify-center items-end max-[900px]:flex-col max-[900px]:items-center"
+      >
         <Image
           src="/images/parent-usual-hours.png"
           alt="Parent app usual hours"
@@ -46,7 +50,7 @@ export default function AttendanceScheduling() {
           height={1584}
           className="h-[460px] w-auto rounded-[22px] border border-[#e4eef6] shadow-[0_18px_44px_rgba(13,27,42,.14)]"
         />
-      </div>
+      </FadeIn>
       </div>
     </section>
   );

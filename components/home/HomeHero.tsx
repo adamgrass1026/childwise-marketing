@@ -1,4 +1,5 @@
 import HeroShowcase from "./HeroShowcase";
+import FadeIn from "./FadeIn";
 
 export default function HomeHero() {
   return (
@@ -6,10 +7,10 @@ export default function HomeHero() {
       className="max-w-[1440px] mx-auto px-[72px] pt-[78px] pb-10 grid grid-cols-[1fr_1.05fr] gap-12 items-center max-[900px]:grid-cols-1 max-[900px]:px-6 max-[900px]:pt-12"
       style={{
         background:
-          "radial-gradient(900px 520px at 78% 30%, #F0F7FC 0%, rgba(240,247,252,0) 70%)",
+          "radial-gradient(1200px 640px at 72% 20%, #E8F4FB 0%, rgba(232,244,251,0) 70%)",
       }}
     >
-      <div>
+      <FadeIn immediate>
         <div className="font-bold text-[15px] tracking-[.16em] text-primary mb-[18px]">
           OUR COMPLETE CHILDCARE MANAGEMENT SYSTEM (CMS)
         </div>
@@ -43,8 +44,10 @@ export default function HomeHero() {
             See the workflow
           </a>
         </div>
-      </div>
-      <HeroShowcase />
+      </FadeIn>
+      <FadeIn immediate delay={120}>
+        <HeroShowcase />
+      </FadeIn>
     </section>
   );
 }
