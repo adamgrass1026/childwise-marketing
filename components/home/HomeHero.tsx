@@ -39,9 +39,9 @@ export default function HomeHero() {
         </div>
       </div>
       <Image
-        src="/images/schedule-room-week.png"
+        src="/images/schedule-room-week-nosidebar.png"
         alt="ChildWise room week with children's attendance times and staff shifts"
-        width={1800}
+        width={1502}
         height={971}
         priority
         className="w-full h-auto rounded-[18px] border border-[#e4eef6] shadow-[0_24px_60px_rgba(13,27,42,.14)]"

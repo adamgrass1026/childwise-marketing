@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function HomeFooter() {
   return (
@@ -7,10 +8,13 @@ export default function HomeFooter() {
         <div className="flex items-start justify-between flex-wrap gap-8 pb-8">
           <div>
             <Link href="/" className="inline-flex no-underline mb-3">
-              <span className="font-heading font-bold text-xl tracking-tight">
-                <span className="text-white">Child</span>
-                <span className="text-teal">Wise</span>
-              </span>
+              <Image
+                src="/images/logo-wordmark-white.png"
+                alt="ChildWise"
+                width={1983}
+                height={793}
+                className="h-7 w-auto"
+              />
             </Link>
             <p className="text-sm text-white/50 max-w-[360px]">
               Our complete childcare management system (CMS).

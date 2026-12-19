@@ -5,9 +5,9 @@ export default function TeachersSection() {
     <section id="teachers" className="bg-page-bg">
       <div className="max-w-[1440px] mx-auto px-[72px] py-16 grid grid-cols-[1.1fr_.9fr] gap-12 items-center max-[900px]:grid-cols-1 max-[900px]:px-6 max-[900px]:py-12">
         <Image
-          src="/images/observations-review-drafts.png"
+          src="/images/observations-review-drafts-nosidebar.png"
           alt="Teacher reviewing drafted observations"
-          width={1800}
+          width={1502}
           height={971}
           className="w-full h-auto rounded-2xl border border-[#e4eef6] shadow-[0_18px_44px_rgba(13,27,42,.12)] max-[900px]:order-2"
         />
