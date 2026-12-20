@@ -13,9 +13,9 @@ export default function AttendanceScheduling() {
           The week&apos;s attendance feeds next week&apos;s staff schedule.
         </h2>
         <p className="text-lg leading-[1.55] text-[#2c3d50]">
-          Parents set usual hours, or change them week by week, in the parent
-          app or a browser link. ChildWise uses those times to build the staff
-          schedule for the week ahead. Directors review and confirm it.
+          Parents set usual hours in the app or a browser link. ChildWise
+          builds the staff schedule for the week ahead; directors review and
+          confirm it.
         </p>
         <ul className="mt-[18px] list-none p-0">
           {[
