@@ -26,9 +26,9 @@ export default function HomeHero() {
           The center&apos;s day, in one connected workflow.
         </p>
         <p className="mt-[22px] text-[21px] leading-[1.5] text-[#243447] max-w-[620px] max-[900px]:text-lg">
-          Attendance, next week&apos;s staff schedule, teacher observations, and
-          family updates move through the same system. Built by a center owner,
-          and used in his own centers.
+          Attendance, staff schedules, teacher observations, and family
+          updates move through one system. Built by a center owner, and used
+          in his own centers.
         </p>
         <div className="mt-[30px] flex gap-4 items-center flex-wrap">
           <a

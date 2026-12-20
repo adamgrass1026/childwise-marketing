@@ -1,54 +1,32 @@
+import {
+  Receipt,
+  Bot,
+  TrendingUp,
+  CalendarDays,
+  UserCheck,
+  Camera,
+  ClipboardList,
+  Users,
+  MessageSquare,
+  AlertTriangle,
+  Gauge,
+  BarChart3,
+} from "lucide-react";
 import FadeIn from "./FadeIn";
 
 const items = [
-  {
-    title: "Billing and invoicing",
-    body: "Automated tuition, subsidy management, and invoicing.",
-  },
-  {
-    title: "AI staff assistant",
-    body: "Staff can ask a question and get an answer in the same system.",
-  },
-  {
-    title: "Predictive enrollment",
-    body: "Forecasts when spots will open, and matches waitlisted families to those openings.",
-  },
-  {
-    title: "Staff scheduling",
-    body: "Builds next week's staff schedule from attendance, within ratio, qualification, and overtime rules.",
-  },
-  {
-    title: "Attendance",
-    body: "Parents submit attendance times, or ChildWise predicts them. No manual attendance entry for admins.",
-  },
-  {
-    title: "AI observations",
-    body: "Drafted for the teacher to review and approve, mapped to state standards.",
-  },
-  {
-    title: "Enrollment intake",
-    body: "When a waitlisted family accepts a spot, intake forms, the document checklist, and the start-date timeline go out together.",
-  },
-  {
-    title: "Child and family records",
-    body: "Profiles, medical records, authorized pickups, and family communication.",
-  },
-  {
-    title: "Parent messaging",
-    body: "Messages, daily reports, photos, and emergency alerts, in the app or a browser link.",
-  },
-  {
-    title: "Incident reporting",
-    body: "Digital incident reports with photos and parent notifications.",
-  },
-  {
-    title: "Ratio monitoring",
-    body: "Watches classroom ratios through the day and flags rooms that are short.",
-  },
-  {
-    title: "Reports and analytics",
-    body: "Director dashboards, attendance reports, and financial summaries.",
-  },
+  { title: "Billing and invoicing", Icon: Receipt },
+  { title: "AI staff assistant", Icon: Bot },
+  { title: "Predictive enrollment", Icon: TrendingUp },
+  { title: "Staff scheduling", Icon: CalendarDays },
+  { title: "Attendance", Icon: UserCheck },
+  { title: "AI observations", Icon: Camera },
+  { title: "Enrollment intake", Icon: ClipboardList },
+  { title: "Child and family records", Icon: Users },
+  { title: "Parent messaging", Icon: MessageSquare },
+  { title: "Incident reporting", Icon: AlertTriangle },
+  { title: "Ratio monitoring", Icon: Gauge },
+  { title: "Reports and analytics", Icon: BarChart3 },
 ];
 
 export default function IncludedGrid() {
@@ -63,22 +41,23 @@ export default function IncludedGrid() {
           One system for the whole center.
         </h2>
         <p className="text-[#3d4f63] text-lg leading-[1.45] max-w-[980px]">
-          The daily workflow sits inside a complete childcare management
-          system, with billing, the AI staff assistant, predictive enrollment,
-          and the rest of the center&apos;s records in the same place.
+          Billing, the AI staff assistant, predictive enrollment, and the rest
+          of the center&apos;s records, in the same place.
         </p>
       </FadeIn>
       <div className="grid grid-cols-4 gap-3.5 max-[900px]:grid-cols-2 max-[560px]:grid-cols-1">
-        {items.map((it, i) => (
+        {items.map(({ title, Icon }, i) => (
           <FadeIn
-            key={it.title}
+            key={title}
             delay={i * 40}
-            className="bg-white border border-[#e4eef6] rounded-2xl pt-5 px-[18px] pb-[18px]"
+            className="flex items-center gap-3 bg-white border border-[#d9e7f2] rounded-[14px] py-3.5 px-4"
           >
-            <h3 className="font-heading font-bold text-lg leading-[1.25] mb-1.5">
-              {it.title}
+            <span className="flex items-center justify-center w-9 h-9 shrink-0 rounded-[10px] bg-mist">
+              <Icon size={20} strokeWidth={1.75} color="#1B6CA8" />
+            </span>
+            <h3 className="font-heading font-bold text-lg leading-[1.25]">
+              {title}
             </h3>
-            <p className="text-[15px] leading-[1.4] text-[#2c3d50]">{it.body}</p>
           </FadeIn>
         ))}
       </div>

@@ -23,8 +23,8 @@ export default function TeachersSection() {
           </h2>
           <p className="text-lg leading-[1.55] text-[#2c3d50]">
             A photo or a quick voice note becomes a draft observation. The
-            teacher reviews it, edits it, and approves it before it is saved or
-            shared. Drafts are mapped to state standards.
+            teacher reviews, edits, and approves it before anything is saved
+            or shared.
           </p>
           <ul className="mt-[18px] list-none p-0">
             {[
