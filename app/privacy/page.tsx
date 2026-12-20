@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "How ChildWise collects, uses, and protects information for childcare centers, staff, and families.",
+    "The ChildWise privacy policy.",
   alternates: {
     canonical: "/privacy",
   },
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     siteName: "ChildWise",
     title: "Privacy Policy | ChildWise",
     description:
-      "How ChildWise collects, uses, and protects information for childcare centers, staff, and families.",
+    "The ChildWise privacy policy.",
     url: "/privacy",
   },
 };

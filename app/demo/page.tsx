@@ -8,7 +8,7 @@ import GuidedDemoFrame from "@/components/GuidedDemoFrame";
 export const metadata: Metadata = {
   title: "Book a Live Demo",
   description:
-    "See ChildWise in action — book a 15-minute live demo. Auto staff scheduling, built-in training, AI observations, and enrollment forecasting for childcare centers.",
+    "Every director deserves an assistant director. Every teacher deserves an assistant teacher. ChildWise is our complete childcare management system (CMS): attendance-built staff schedules, AI-drafted observations mapped to state standards, predictive enrollment, and billing.",
   alternates: { canonical: "/demo" },
 };
 
@@ -21,7 +21,7 @@ const REVIEWS: { quote: string; name: string }[] = [];
 const SHOW_PARENT_HOURS_STEP = false;
 // Operator photo not yet supplied.
 const SHOW_OPERATOR_PHOTO = false;
-const OPERATOR_PHOTO_SRC = ""; // e.g. "/demo/adam-grass.jpg"
+const OPERATOR_PHOTO_SRC = "";
 
 const PROOF_POINTS = [
   "Enrollment and paperwork, handled.",
@@ -32,7 +32,7 @@ const PROOF_POINTS = [
 const WALKTHROUGH = [
   "Your week's staff schedule built in front of you.",
   "Enrollment from first inquiry to signed paperwork.",
-  "How billing, payments and training fit in one place.",
+  "How billing, enrollment, and records fit in one place.",
 ];
 
 function Caption({ children }: { children: React.ReactNode }) {
@@ -94,11 +94,11 @@ export default function DemoPage() {
         <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.1fr] gap-10 lg:gap-16 items-center mt-8 lg:mt-14">
           <div className="max-w-[560px] lg:col-start-1 lg:row-start-1">
             <h1 className="font-heading text-[clamp(32px,4vw,48px)] font-bold text-white leading-[1.08] tracking-tight">
-              It&apos;s not just software. This is your{" "}
+              It&apos;s more than software. Meet your{" "}
               <span className="text-teal">assistant director</span>.
             </h1>
             <p className="text-[19px] text-white/75 leading-relaxed mt-4">
-              One price. A whole front office.
+              Every director deserves an assistant director. Every teacher deserves an assistant teacher.
             </p>
             <a
               href="#book"
@@ -112,7 +112,7 @@ export default function DemoPage() {
             <DemoHeroMedia
               videoSrc="/videos/demo-intro.mp4"
               poster="/videos/demo-intro-poster.jpg"
-              alt="Two-minute introduction to ChildWise from founder Adam Grass"
+              alt="A two-minute introduction to ChildWise"
             />
           </div>
 
@@ -204,7 +204,7 @@ export default function DemoPage() {
                 mobileHeight={1185}
               />
               <Caption>
-                AI drafts each child&apos;s observation from classroom photos and maps it to your state&apos;s learning standards. Nothing reaches a family until you approve it.
+                AI-drafted observations mapped to state standards, ready for teachers to review and approve.
               </Caption>
             </div>
           </div>
@@ -266,12 +266,12 @@ export default function DemoPage() {
           </h2>
           {SHOW_OPERATOR_PHOTO && OPERATOR_PHOTO_SRC ? (
             <div className="mt-7 w-[120px] h-[120px] rounded-full overflow-hidden border-2 border-teal/50 mx-auto">
-              <Image src={OPERATOR_PHOTO_SRC} alt="Adam Grass, founder of ChildWise" width={240} height={240} className="w-full h-full object-cover" />
+              <Image src={OPERATOR_PHOTO_SRC} alt="The operator you'll meet on the call" width={240} height={240} className="w-full h-full object-cover" />
             </div>
           ) : null}
           <p className="text-[17px] text-white/80 leading-[1.75] mt-6">
-            I&apos;m Adam Grass. I own and run licensed childcare centers in Michigan, and I built
-            ChildWise for my own programs. You&apos;ll be talking to someone who does your job.
+            You&apos;ll talk to someone who runs childcare centers on ChildWise every
+            day, not a sales rep.
           </p>
         </section>
 
@@ -295,7 +295,7 @@ export default function DemoPage() {
             Pick a time
           </h2>
           <p className="text-[16px] text-white/70 text-center mt-3">
-            Free onboarding and free data migration from your current software.
+            Onboarding and data migration are included.
           </p>
           {/* min-height matches the embed's final rendered height so Calendly's
               late iframe resize doesn't change page height mid smooth-scroll

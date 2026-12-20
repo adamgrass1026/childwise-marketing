@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     template: "%s | ChildWise",
   },
   description:
-    "ChildWise is the AI childcare management software that auto-builds staff schedules, tracks licensing and CEU training, drafts observations, and forecasts enrollment. Built for childcare centers, preschools, and in-home daycares. Founder pricing $79.99/mo.",
+    "Every director deserves an assistant director. Every teacher deserves an assistant teacher. ChildWise is our complete childcare management system (CMS): attendance-built staff schedules, AI-drafted observations mapped to state standards, predictive enrollment, and billing.",
   applicationName: "ChildWise",
   generator: "Next.js",
   referrer: "origin-when-cross-origin",
@@ -45,7 +45,6 @@ export const metadata: Metadata = {
     "child care software",
     "in-home daycare software",
     "childcare attendance app",
-    "CDA training tracker",
     "childcare licensing compliance software",
     "childcare billing software",
     "Brightwheel alternative",
@@ -68,14 +67,14 @@ export const metadata: Metadata = {
     title:
       "ChildWise — AI Childcare Management Software for Centers & Daycares",
     description:
-      "Auto staff scheduling, built-in CEU training, AI observations, and predictive enrollment — the intelligent operating system built for childcare centers. Founder pricing $79.99/mo.",
+      "Every director deserves an assistant director. Every teacher deserves an assistant teacher. ChildWise is our complete childcare management system (CMS): attendance-built staff schedules, AI-drafted observations mapped to state standards, predictive enrollment, and billing.",
   },
   twitter: {
     card: "summary_large_image",
     title:
       "ChildWise — AI Childcare Management Software",
     description:
-      "Auto scheduling, training compliance, observations, and enrollment forecasting for childcare centers. Founder pricing $79.99/mo.",
+      "Every director deserves an assistant director. Every teacher deserves an assistant teacher. ChildWise is our complete childcare management system (CMS): attendance-built staff schedules, AI-drafted observations mapped to state standards, predictive enrollment, and billing.",
     creator: "@childwise",
   },
   robots: {

@@ -27,12 +27,6 @@ export default function HomeFooter() {
             >
               Sign in
             </a>
-            <a
-              href="https://childwiselearning.com"
-              className="text-white/60 no-underline hover:text-white"
-            >
-              ChildWise Learning
-            </a>
           </div>
         </div>
 
