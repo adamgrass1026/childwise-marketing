@@ -22,13 +22,14 @@ export default function HomeHero() {
             Meet your assistant director.
           </span>
         </h1>
-        <p className="font-heading font-semibold text-2xl leading-[1.35] text-primary mt-[18px] max-[900px]:text-xl">
-          The center&apos;s day, in one connected workflow.
+        <p className="font-heading font-semibold text-[22px] leading-[1.35] text-primary mt-[18px] max-w-[640px] max-[900px]:text-xl">
+          Every director deserves an assistant director. Every teacher
+          deserves an assistant teacher.
         </p>
         <p className="mt-[22px] text-[21px] leading-[1.5] text-[#243447] max-w-[620px] max-[900px]:text-lg">
-          Attendance, staff schedules, teacher observations, and family
-          updates move through one system. Built by a center owner, and used
-          in his own centers.
+          Parents enter attendance. ChildWise builds the staff schedule,
+          drafts observations for teachers, and keeps families updated. Built
+          by a center owner, and used in his own centers.
         </p>
         <div className="mt-[30px] flex gap-4 items-center flex-wrap">
           <a

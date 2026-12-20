@@ -4,22 +4,22 @@ const steps = [
   {
     num: 1,
     title: "Attendance comes in",
-    body: "Parents submit attendance times, or ChildWise predicts them.",
+    body: "From parents, on their phones.",
   },
   {
     num: 2,
-    title: "The schedule is built",
-    body: "ChildWise builds next week's staff schedule within ratio, qualification, and overtime rules.",
+    title: "The schedule builds itself",
+    body: "Ratio-compliant, automatically.",
   },
   {
     num: 3,
-    title: "Teachers review observations",
-    body: "Observations are drafted for the teacher to review and approve.",
+    title: "Teachers approve observations",
+    body: "Drafted for them, not by them.",
   },
   {
     num: 4,
     title: "Families get the update",
-    body: "Families receive an update about their child's day.",
+    body: "About their own child's day.",
   },
 ];
 
@@ -31,7 +31,7 @@ export default function Workflow() {
           How the work moves through ChildWise
         </h2>
         <p className="text-[#d5e4ef] text-[17px] mb-[26px]">
-          Each step hands off to the next, inside one system.
+          Four steps. Each one hands off to the next.
         </p>
         <div className="grid grid-cols-4 gap-3.5 max-[900px]:grid-cols-2 max-[560px]:grid-cols-1">
           {steps.map((s, i) => (
@@ -46,7 +46,7 @@ export default function Workflow() {
               <h3 className="font-heading font-bold text-xl leading-[1.25] mb-2">
                 {s.title}
               </h3>
-              <p className="text-base leading-[1.45] text-[#2c3d50]">{s.body}</p>
+              <p className="text-[15px] leading-[1.45] text-[#2c3d50]">{s.body}</p>
             </FadeIn>
           ))}
         </div>
