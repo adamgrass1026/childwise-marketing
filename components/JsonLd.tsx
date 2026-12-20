@@ -9,7 +9,7 @@ const organization = {
   url: SITE_URL,
   logo: `${SITE_URL}/icon`,
   description:
-    "ChildWise is the AI-powered childcare management platform for daycare centers, preschools, and in-home providers. Auto staff scheduling, built-in CEU training, observations, and predictive enrollment in one connected operating system.",
+    "ChildWise is our complete childcare management system (CMS) for daycare centers, preschools, and in-home providers. Attendance-built staff scheduling, AI-drafted observations, predictive enrollment, and billing in one connected system.",
   email: "hello@childwisesoftware.com",
   sameAs: ["https://childwiselearning.com"],
   contactPoint: [
@@ -37,7 +37,7 @@ const website = {
   url: SITE_URL,
   name: "ChildWise",
   description:
-    "AI childcare management software — scheduling, training, observations, and enrollment for childcare centers.",
+    "Childcare management software — scheduling, observations, enrollment, and billing for childcare centers.",
   publisher: { "@id": `${SITE_URL}/#organization` },
   inLanguage: "en-US",
 };
@@ -52,11 +52,10 @@ const softwareApplication = {
   operatingSystem: "Web, iOS, Android",
   url: SITE_URL,
   description:
-    "ChildWise is an AI-powered childcare management platform that automates staff scheduling, tracks licensing and CEU training, drafts developmental observations, and forecasts enrollment for childcare centers and in-home daycares.",
+    "ChildWise is a complete childcare management system that builds staff schedules from attendance, drafts developmental observations for teacher approval, forecasts enrollment, and handles billing for childcare centers and in-home daycares.",
   featureList: [
-    "AI auto staff scheduling",
+    "Attendance-built staff scheduling",
     "State-licensed ratio compliance",
-    "CDA and CEU training tracker",
     "AI-drafted child observations",
     "Predictive enrollment forecasting",
     "Parent messaging and attendance",

@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "The Terms of Service governing use of the ChildWise childcare center management platform, including subscriptions and payment processing through Finix.",
+    "The ChildWise Terms of Service.",
   alternates: {
     canonical: "/terms",
   },
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     siteName: "ChildWise",
     title: "Terms of Service | ChildWise",
     description:
-      "The Terms of Service governing use of the ChildWise childcare center management platform, including subscriptions and payment processing through Finix.",
+      "The ChildWise Terms of Service.",
     url: "/terms",
   },
 };
@@ -81,7 +81,7 @@ export default function TermsPage() {
 
           <TermsSection title="3. Related Services — ChildWise Learning">
             <p>
-              ChildWise Learning is a separate continuing-education and training
+              ChildWise Learning is a separate continuing-education
               platform operated under common ownership with ChildWise Software
               LLC. ChildWise Learning is offered through its own website and is
               governed by its own terms of service. Use of the ChildWise platform
@@ -124,7 +124,7 @@ export default function TermsPage() {
                 5.1 Subscription fees.
               </strong>{" "}
               Access to the Services is provided on a subscription basis at the
-              rates stated in your order form, founders offer, or other written
+              rates stated in your order form, promotional offer, or other written
               agreement with ChildWise. Unless otherwise stated, subscription fees
               are billed monthly in advance and are non-refundable except as
               required by law or expressly stated in your agreement.
@@ -134,7 +134,7 @@ export default function TermsPage() {
               may change subscription pricing with at least thirty (30)
               days&rsquo; written notice; changes take effect at your next billing
               cycle after the notice period. Pricing locked in a written agreement
-              (including founders or promotional pricing) will be honored per that
+              (including promotional pricing) will be honored per that
               agreement.
             </p>
             <p className="mt-4">
