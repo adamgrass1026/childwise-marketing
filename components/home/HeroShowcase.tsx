@@ -21,7 +21,7 @@ const VIEWS = [
   {
     key: "teacher-mobile",
     label: "Teacher schedule",
-    src: "/images/teacher-schedule-mobile.png",
+    src: "/images/teacher-schedule-mobile-clean.png",
     alt: "Teacher's weekly schedule on a phone",
     contain: true,
   },
