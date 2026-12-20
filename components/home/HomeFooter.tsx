@@ -47,12 +47,6 @@ export default function HomeFooter() {
             >
               Terms
             </Link>
-            <Link
-              href="/payment-fees"
-              className="text-xs text-white/30 no-underline hover:text-white/60"
-            >
-              Payment Fees
-            </Link>
           </div>
         </div>
       </div>

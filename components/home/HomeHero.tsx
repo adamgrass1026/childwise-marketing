@@ -23,13 +23,14 @@ export default function HomeHero() {
           </span>
         </h1>
         <p className="font-heading font-semibold text-[22px] leading-[1.35] text-primary mt-[18px] max-w-[640px] max-[900px]:text-xl">
-          Every director deserves an assistant director. Every teacher
-          deserves an assistant teacher.
+          Every director needs an assistant director. Every teacher deserves
+          an assistant teacher in the classroom.
         </p>
         <p className="mt-[22px] text-[21px] leading-[1.5] text-[#243447] max-w-[620px] max-[900px]:text-lg">
-          Parents enter attendance. ChildWise builds the staff schedule,
-          drafts observations for teachers, and keeps families updated. Built
-          by a center owner, and used in his own centers.
+          Attendance comes from parents&apos; submitted hours or from
+          ChildWise&apos;s predictive model. Either way, the staff schedule
+          builds itself, observations are drafted for teachers, and families
+          get their child&apos;s day. Built by childcare operators.
         </p>
         <div className="mt-[30px] flex gap-4 items-center flex-wrap">
           <a

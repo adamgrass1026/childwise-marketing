@@ -1,7 +1,6 @@
 import JsonLd from "@/components/JsonLd";
 import HomeNav from "@/components/home/HomeNav";
 import HomeHero from "@/components/home/HomeHero";
-import Workflow from "@/components/home/Workflow";
 import StepSections from "@/components/home/StepSections";
 import IncludedGrid from "@/components/home/IncludedGrid";
 import CloseBand from "@/components/home/CloseBand";
@@ -14,7 +13,6 @@ export default function Home() {
       <HomeNav />
       <main>
         <HomeHero />
-        <Workflow />
         <StepSections />
         <IncludedGrid />
         <CloseBand />

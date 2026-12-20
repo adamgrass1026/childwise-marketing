@@ -5,22 +5,25 @@ import Image from "next/image";
 
 const VIEWS = [
   {
-    key: "schedule",
-    label: "Staff schedule",
-    src: "/images/schedule-room-week-nosidebar.png",
-    alt: "ChildWise room week with children's attendance times and staff shifts",
-  },
-  {
     key: "observations",
     label: "Observations",
     src: "/images/observations-review-drafts-nosidebar.png",
     alt: "Teacher reviewing drafted observations",
+    contain: false,
   },
   {
     key: "assistant",
     label: "Staff assistant",
     src: "/images/staff-assistant-answer-nosidebar.png",
     alt: "Staff assistant answering a licensing question",
+    contain: false,
+  },
+  {
+    key: "teacher-mobile",
+    label: "Teacher schedule",
+    src: "/images/teacher-schedule-mobile.png",
+    alt: "Teacher's weekly schedule on a phone",
+    contain: true,
   },
 ];
 
@@ -88,9 +91,13 @@ export default function HeroShowcase() {
             sizes="(max-width: 900px) 100vw, 55vw"
             priority={i === 0}
             loading={i === 0 ? undefined : "lazy"}
-            className={`object-cover object-left-top ${
-              reduced ? "" : "transition-opacity duration-[600ms]"
-            } ${i === active ? "opacity-100" : "opacity-0"}`}
+            className={`${
+              v.contain
+                ? "object-contain bg-page-bg py-3"
+                : "object-cover object-left-top"
+            } ${reduced ? "" : "transition-opacity duration-[600ms]"} ${
+              i === active ? "opacity-100" : "opacity-0"
+            }`}
           />
         ))}
       </div>

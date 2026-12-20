@@ -11,6 +11,7 @@ const toneBg: Record<Tone, string> = {
 
 export default function StepSection({
   id,
+  anchorId,
   tone,
   num,
   label,
@@ -21,6 +22,7 @@ export default function StepSection({
   imageSide,
 }: {
   id: string;
+  anchorId?: string;
   tone: Tone;
   num: number;
   label: string;
@@ -94,6 +96,7 @@ export default function StepSection({
   );
   return (
     <section id={id} className={toneBg[tone]}>
+      {anchorId ? <span id={anchorId} aria-hidden="true" /> : null}
       <div className="max-w-[1440px] mx-auto px-[72px] py-11 grid grid-cols-2 gap-9 items-center max-[900px]:grid-cols-1 max-[900px]:px-6">
         {imageSide === "left" ? (
           <>

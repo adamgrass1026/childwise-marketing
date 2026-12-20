@@ -1,20 +1,22 @@
 import Image from "next/image";
 import StepSection from "./StepSection";
+import FadeIn from "./FadeIn";
 
 export default function StepSections() {
   return (
     <>
+      {/* Step 1 doubles as the nav's workflow anchor; #attendance kept inside */}
       <StepSection
-        id="attendance"
+        id="workflow"
+        anchorId="attendance"
         tone="white"
         num={1}
-        label="Attendance comes in"
-        heading="Parents tell you when their child will be there."
-        body="Usual hours are set once in the parent app or a browser link, and changed week by week when life changes. Nobody at the front desk types it in."
+        label="Attendance"
+        heading="Attendance forecasts itself—your way."
+        body="Parents submit weekly hours in the app or a browser link. Or ChildWise's predictive attendance model forecasts it from your own check-in history—no parent entry required. Pick the path that fits each family."
         bullets={[
-          "Parents set and update hours themselves",
-          "ChildWise predicts attendance for families who don't",
-          "Those hours are the input to everything that follows",
+          "Parent-submitted hours, updated week by week",
+          "Predictive attendance with no entry from anyone",
         ]}
         imageSide="right"
         image={
@@ -31,11 +33,10 @@ export default function StepSections() {
         id="schedule"
         tone="navy"
         num={2}
-        label="The schedule builds itself"
-        heading="ChildWise builds a ratio-compliant staff schedule. Automatically."
-        body="From the hours parents submitted, ChildWise writes next week's staff schedule for every room, inside your state's ratios, each teacher's qualifications, and overtime limits. The director reviews it and publishes it. That's the whole job."
+        label="The schedule"
+        heading="A ratio-compliant staff schedule. Built automatically."
+        body="From either path, ChildWise writes next week's schedule for every room inside your state's ratios, each teacher's qualifications, overtime limits, and approved time off. The director reviews and publishes."
         bullets={[
-          "Honors approved time off before it schedules anyone",
           "Flags the one shift it can't cover, and says why",
           "Teachers see their own week on their phone; the room schedule prints",
         ]}
@@ -54,13 +55,10 @@ export default function StepSections() {
         id="teachers"
         tone="lightblue"
         num={3}
-        label="Teachers approve observations"
-        heading="Observations are drafted for the teacher. The teacher decides."
-        body="A photo or a quick voice note becomes a draft observation, mapped to your state's learning standards. The teacher reviews, edits, and approves it before anything is saved or shared."
-        bullets={[
-          "Nothing reaches a family without a teacher's approval",
-          "Approved observations build each child's portfolio",
-        ]}
+        label="Observations"
+        heading="Drafted for the teacher. The teacher decides."
+        body="A photo or a quick voice note becomes a draft observation, mapped to your state's learning standards. Teachers review and approve every observation before it's saved or shared."
+        bullets={["Approved observations build each child's portfolio"]}
         imageSide="right"
         image={
           <Image
@@ -72,25 +70,30 @@ export default function StepSections() {
           />
         }
       />
-      <StepSection
-        id="families"
-        tone="white"
-        num={4}
-        label="Families get the update"
-        heading="Families see their own child's day, not a group blast."
-        body="Once a teacher approves an observation, the family receives it, along with photos and the daily report, in the app or a browser link. Messages and emergency alerts travel the same way."
-        imageSide="left"
-        image={
-          <div
-            className="flex items-center justify-center h-[520px] w-[293px] rounded-[22px] border-2 border-dashed border-[#9fb8cc] bg-page-bg"
-            aria-hidden="true"
-          >
-            <span className="text-[#3d4f63] text-sm text-center px-6">
-              Parent app: child&apos;s day update
-            </span>
-          </div>
-        }
-      />
+      {/* Step 4: no Heritage Hollow parent-app day-update capture exists in the
+          repo, so per spec the text spans the section — no substitutes. */}
+      <section id="families" className="bg-white">
+        <div className="max-w-[1440px] mx-auto px-[72px] py-11 max-[900px]:px-6">
+          <FadeIn className="max-w-[720px]">
+            <div className="flex items-center gap-2.5 mb-4">
+              <span className="flex items-center justify-center w-[26px] h-[26px] rounded-full font-heading font-bold text-sm bg-primary text-white">
+                4
+              </span>
+              <span className="font-heading font-bold text-[13px] tracking-[.14em] uppercase text-primary">
+                Families
+              </span>
+            </div>
+            <h2 className="font-heading font-bold text-[38px] leading-[1.15] tracking-[-.02em] mb-4 text-ink max-[900px]:text-3xl">
+              Families see their own child&apos;s day.
+            </h2>
+            <p className="text-lg leading-[1.55] text-[#2c3d50]">
+              Once a teacher approves an observation, the family receives it
+              with photos and the daily report, in the app or a browser link.
+              Messages and alerts travel the same way.
+            </p>
+          </FadeIn>
+        </div>
+      </section>
     </>
   );
 }
