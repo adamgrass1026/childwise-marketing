@@ -31,7 +31,7 @@ export default function HomeNav() {
           </a>
           <a
             href="https://app.childwisesoftware.com/login"
-            className="no-underline font-heading font-semibold text-base text-primary max-[560px]:text-sm"
+            className="no-underline font-heading font-semibold text-base text-primary whitespace-nowrap max-[560px]:text-sm"
           >
             Sign in
           </a>
