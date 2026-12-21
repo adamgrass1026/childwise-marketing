@@ -5,56 +5,73 @@ import FadeIn from "./FadeIn";
 export default function StepSections() {
   return (
     <>
-      {/* Step 1 doubles as the nav's workflow anchor; #attendance kept inside */}
-      <StepSection
-        id="workflow"
-        anchorId="attendance"
-        tone="white"
-        num={1}
-        label="Attendance"
-        heading="Attendance forecasts itself—your way."
-        body="Parents submit weekly hours in the app or a browser link. Or ChildWise's predictive attendance model forecasts it from your own check-in history—no parent entry required. Pick the path that fits each family."
-        bullets={[
-          "Parent-submitted hours, updated week by week",
-          "Predictive attendance with no entry from anyone",
-        ]}
-        imageSide="right"
-        image={
-          <Image
-            src="/images/parent-usual-hours.png"
-            alt="Parent app usual hours"
-            width={900}
-            height={1584}
-            className="h-[520px] w-auto rounded-[22px] border border-[#e4eef6] shadow-[0_18px_44px_rgba(13,27,42,.14)]"
-          />
-        }
-      />
-      <StepSection
-        id="schedule"
-        tone="ocean"
-        num={2}
-        label="The schedule"
-        heading="A ratio-compliant staff schedule. Built automatically."
-        body="From either path, ChildWise writes next week's schedule for every room inside your state's ratios, each teacher's qualifications, overtime limits, and approved time off. The director reviews and publishes."
-        bullets={[
-          "Flags the one shift it can't cover, and says why",
-          "Teachers see their own week on their phone; the room schedule prints",
-        ]}
-        imageSide="left"
-        image={
-          <Image
-            src="/images/teacher-schedule-mobile-clean.png"
-            alt="Teacher's weekly schedule on a phone"
-            width={729}
-            height={1362}
-            className="h-[520px] w-auto rounded-[22px] border border-white/[.15] shadow-[0_18px_44px_rgba(0,0,0,.35)]"
-          />
-        }
-      />
+      {/* Combined step 1: attendance + schedule on one Ocean band. Carries the
+          nav's #workflow target plus the legacy #attendance/#schedule anchors. */}
+      <section id="workflow" className="bg-primary">
+        <span id="attendance" aria-hidden="true" />
+        <span id="schedule" aria-hidden="true" />
+        <div className="max-w-[1440px] mx-auto px-[72px] py-11 grid grid-cols-2 gap-9 items-center max-[900px]:grid-cols-1 max-[900px]:px-6">
+          <FadeIn className="max-[900px]:order-1">
+            <div className="flex items-center gap-2.5 mb-4">
+              <span className="flex items-center justify-center w-[26px] h-[26px] rounded-full font-heading font-bold text-sm bg-white text-primary">
+                1
+              </span>
+              <span className="font-heading font-bold text-[13px] tracking-[.14em] uppercase text-white">
+                Attendance and the schedule
+              </span>
+            </div>
+            <h2 className="font-heading font-bold text-[38px] leading-[1.15] tracking-[-.02em] mb-4 text-white max-[900px]:text-3xl">
+              Attendance forecasts itself—and builds next week&apos;s
+              schedule.
+            </h2>
+            <p className="text-lg leading-[1.55] text-white">
+              Parents submit weekly hours in the app or a browser link, or
+              ChildWise&apos;s predictive attendance model forecasts it from
+              your own check-in history—no parent entry required. From either
+              path, ChildWise writes a ratio-compliant staff schedule for
+              every room inside your state&apos;s ratios, teacher
+              qualifications, overtime limits, and approved time off. The
+              director reviews and publishes.
+            </p>
+            <ul className="mt-[18px] list-none p-0">
+              {[
+                "Flags the one shift it can't cover, and says why",
+                "Teachers see their own week on their phone; the room schedule prints",
+              ].map((b) => (
+                <li
+                  key={b}
+                  className="relative text-[17px] leading-[1.45] py-2 pl-7 text-white before:content-[''] before:absolute before:left-0 before:top-3.5 before:w-3 before:h-3 before:rounded-full before:bg-white"
+                >
+                  {b}
+                </li>
+              ))}
+            </ul>
+          </FadeIn>
+          <FadeIn
+            delay={120}
+            className="flex gap-6 justify-center items-end max-[900px]:order-2 max-[560px]:flex-col max-[560px]:items-center"
+          >
+            <Image
+              src="/images/parent-usual-hours.png"
+              alt="Parent app usual hours"
+              width={900}
+              height={1584}
+              className="h-[480px] w-auto rounded-[22px] border border-white/[.15] shadow-[0_18px_44px_rgba(0,0,0,.35)] max-[900px]:h-[300px] max-[560px]:h-[480px]"
+            />
+            <Image
+              src="/images/teacher-schedule-mobile-clean.png"
+              alt="Teacher's weekly schedule on a phone"
+              width={729}
+              height={1362}
+              className="h-[480px] w-auto rounded-[22px] border border-white/[.15] shadow-[0_18px_44px_rgba(0,0,0,.35)] max-[900px]:h-[300px] max-[560px]:h-[480px]"
+            />
+          </FadeIn>
+        </div>
+      </section>
       <StepSection
         id="teachers"
         tone="lightblue"
-        num={3}
+        num={2}
         label="Observations"
         heading="Drafted for the teacher. The teacher decides."
         body="A photo or a quick voice note becomes a draft observation, mapped to your state's learning standards. Teachers review and approve every observation before it's saved or shared."
@@ -70,14 +87,14 @@ export default function StepSections() {
           />
         }
       />
-      {/* Step 4: no Heritage Hollow parent-app day-update capture exists in the
-          repo, so per spec the text spans the section — no substitutes. */}
+      {/* Families: no HH parent-app day-update capture exists in the repo, so
+          per spec the text spans the section — no substitutes. */}
       <section id="families" className="bg-white">
         <div className="max-w-[1440px] mx-auto px-[72px] py-11 max-[900px]:px-6">
           <FadeIn className="max-w-[720px]">
             <div className="flex items-center gap-2.5 mb-4">
               <span className="flex items-center justify-center w-[26px] h-[26px] rounded-full font-heading font-bold text-sm bg-primary text-white">
-                4
+                3
               </span>
               <span className="font-heading font-bold text-[13px] tracking-[.14em] uppercase text-primary">
                 Families
