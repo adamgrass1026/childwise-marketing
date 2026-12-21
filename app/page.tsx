@@ -3,6 +3,7 @@ import HomeNav from "@/components/home/HomeNav";
 import HomeHero from "@/components/home/HomeHero";
 import StepSections from "@/components/home/StepSections";
 import BillingCallout from "@/components/home/BillingCallout";
+import FamiliesSection from "@/components/home/FamiliesSection";
 import IncludedGrid from "@/components/home/IncludedGrid";
 import CloseBand from "@/components/home/CloseBand";
 import HomeFooter from "@/components/home/HomeFooter";
@@ -16,6 +17,7 @@ export default function Home() {
         <HomeHero />
         <StepSections />
         <BillingCallout />
+        <FamiliesSection />
         <IncludedGrid />
         <CloseBand />
       </main>

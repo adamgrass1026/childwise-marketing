@@ -1,30 +1,31 @@
 import Image from "next/image";
 import StepSection from "./StepSection";
+import TwoPathCard from "./TwoPathCard";
 import FadeIn from "./FadeIn";
 
 export default function StepSections() {
   return (
     <>
-      {/* Combined step 1: attendance + schedule on one Ocean band. Carries the
-          nav's #workflow target plus the legacy #attendance/#schedule anchors. */}
-      <section id="workflow" className="bg-primary">
+      {/* Step 1: attendance + schedule, white band, two-path card visual.
+          Carries the nav's #workflow target plus legacy anchors. */}
+      <section id="workflow" className="bg-white">
         <span id="attendance" aria-hidden="true" />
         <span id="schedule" aria-hidden="true" />
         <div className="max-w-[1440px] mx-auto px-[72px] py-11 grid grid-cols-2 gap-9 items-center max-[900px]:grid-cols-1 max-[900px]:px-6">
           <FadeIn className="max-[900px]:order-1">
             <div className="flex items-center gap-2.5 mb-4">
-              <span className="flex items-center justify-center w-[26px] h-[26px] rounded-full font-heading font-bold text-sm bg-white text-primary">
+              <span className="flex items-center justify-center w-[26px] h-[26px] rounded-full font-heading font-bold text-sm bg-primary text-white">
                 1
               </span>
-              <span className="font-heading font-bold text-[13px] tracking-[.14em] uppercase text-white">
+              <span className="font-heading font-bold text-[13px] tracking-[.14em] uppercase text-primary">
                 Attendance and the schedule
               </span>
             </div>
-            <h2 className="font-heading font-bold text-[38px] leading-[1.15] tracking-[-.02em] mb-4 text-white max-[900px]:text-3xl">
+            <h2 className="font-heading font-bold text-[38px] leading-[1.15] tracking-[-.02em] mb-4 text-ink max-[900px]:text-3xl">
               Attendance forecasts itself—and builds next week&apos;s
               schedule.
             </h2>
-            <p className="text-lg leading-[1.55] text-white">
+            <p className="text-lg leading-[1.55] text-[#2c3d50]">
               Parents submit weekly hours in the app or a browser link, or
               ChildWise&apos;s predictive attendance model forecasts it from
               your own check-in history—no parent entry required. From either
@@ -40,31 +41,15 @@ export default function StepSections() {
               ].map((b) => (
                 <li
                   key={b}
-                  className="relative text-[17px] leading-[1.45] py-2 pl-7 text-white before:content-[''] before:absolute before:left-0 before:top-3.5 before:w-3 before:h-3 before:rounded-full before:bg-white"
+                  className="relative text-[17px] leading-[1.45] py-2 pl-7 text-[#243447] before:content-[''] before:absolute before:left-0 before:top-3.5 before:w-3 before:h-3 before:rounded-full before:bg-success"
                 >
                   {b}
                 </li>
               ))}
             </ul>
           </FadeIn>
-          <FadeIn
-            delay={120}
-            className="flex gap-6 justify-center items-end max-[900px]:order-2 max-[560px]:flex-col max-[560px]:items-center"
-          >
-            <Image
-              src="/images/parent-usual-hours.png"
-              alt="Parent app usual hours"
-              width={900}
-              height={1584}
-              className="h-[480px] w-auto rounded-[22px] border border-white/[.15] shadow-[0_18px_44px_rgba(0,0,0,.35)] max-[900px]:h-[300px] max-[560px]:h-[480px]"
-            />
-            <Image
-              src="/images/teacher-schedule-mobile-clean.png"
-              alt="Teacher's weekly schedule on a phone"
-              width={729}
-              height={1362}
-              className="h-[480px] w-auto rounded-[22px] border border-white/[.15] shadow-[0_18px_44px_rgba(0,0,0,.35)] max-[900px]:h-[300px] max-[560px]:h-[480px]"
-            />
+          <FadeIn delay={120} className="flex justify-center max-[900px]:order-2">
+            <TwoPathCard />
           </FadeIn>
         </div>
       </section>
@@ -87,30 +72,6 @@ export default function StepSections() {
           />
         }
       />
-      {/* Families: no HH parent-app day-update capture exists in the repo, so
-          per spec the text spans the section — no substitutes. */}
-      <section id="families" className="bg-white">
-        <div className="max-w-[1440px] mx-auto px-[72px] py-11 max-[900px]:px-6">
-          <FadeIn className="max-w-[720px]">
-            <div className="flex items-center gap-2.5 mb-4">
-              <span className="flex items-center justify-center w-[26px] h-[26px] rounded-full font-heading font-bold text-sm bg-primary text-white">
-                3
-              </span>
-              <span className="font-heading font-bold text-[13px] tracking-[.14em] uppercase text-primary">
-                Families
-              </span>
-            </div>
-            <h2 className="font-heading font-bold text-[38px] leading-[1.15] tracking-[-.02em] mb-4 text-ink max-[900px]:text-3xl">
-              Families see their own child&apos;s day.
-            </h2>
-            <p className="text-lg leading-[1.55] text-[#2c3d50]">
-              Once a teacher approves an observation, the family receives it
-              with photos and the daily report, in the app or a browser link.
-              Messages and alerts travel the same way.
-            </p>
-          </FadeIn>
-        </div>
-      </section>
     </>
   );
 }
