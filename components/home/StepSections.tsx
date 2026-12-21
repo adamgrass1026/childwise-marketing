@@ -31,7 +31,7 @@ export default function StepSections() {
       />
       <StepSection
         id="schedule"
-        tone="navy"
+        tone="ocean"
         num={2}
         label="The schedule"
         heading="A ratio-compliant staff schedule. Built automatically."
@@ -43,11 +43,11 @@ export default function StepSections() {
         imageSide="left"
         image={
           <Image
-            src="/images/schedule-room-week-nosidebar.png"
-            alt="ChildWise room week with children's attendance times and staff shifts"
-            width={1502}
-            height={971}
-            className="w-full h-auto rounded-2xl shadow-[0_18px_44px_rgba(0,0,0,.35)]"
+            src="/images/teacher-schedule-mobile-clean.png"
+            alt="Teacher's weekly schedule on a phone"
+            width={729}
+            height={1362}
+            className="h-[520px] w-auto rounded-[22px] border border-white/[.15] shadow-[0_18px_44px_rgba(0,0,0,.35)]"
           />
         }
       />

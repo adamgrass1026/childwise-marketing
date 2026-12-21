@@ -1,11 +1,12 @@
 import type { ReactNode } from "react";
 import FadeIn from "./FadeIn";
 
-type Tone = "white" | "navy" | "lightblue";
+type Tone = "white" | "navy" | "ocean" | "lightblue";
 
 const toneBg: Record<Tone, string> = {
   white: "bg-white",
   navy: "bg-ink",
+  ocean: "bg-primary",
   lightblue: "bg-page-bg",
 };
 
@@ -33,6 +34,8 @@ export default function StepSection({
   imageSide: "left" | "right";
 }) {
   const navy = tone === "navy";
+  const ocean = tone === "ocean";
+  const dark = navy || ocean;
   const text = (
     <FadeIn
       delay={imageSide === "left" ? 120 : 0}
@@ -41,14 +44,18 @@ export default function StepSection({
       <div className="flex items-center gap-2.5 mb-4">
         <span
           className={`flex items-center justify-center w-[26px] h-[26px] rounded-full font-heading font-bold text-sm ${
-            navy ? "bg-teal text-ink" : "bg-primary text-white"
+            navy
+              ? "bg-teal text-ink"
+              : ocean
+                ? "bg-white text-primary"
+                : "bg-primary text-white"
           }`}
         >
           {num}
         </span>
         <span
           className={`font-heading font-bold text-[13px] tracking-[.14em] uppercase ${
-            navy ? "text-teal" : "text-primary"
+            navy ? "text-teal" : ocean ? "text-white" : "text-primary"
           }`}
         >
           {label}
@@ -56,14 +63,14 @@ export default function StepSection({
       </div>
       <h2
         className={`font-heading font-bold text-[38px] leading-[1.15] tracking-[-.02em] mb-4 max-[900px]:text-3xl ${
-          navy ? "text-white" : "text-ink"
+          dark ? "text-white" : "text-ink"
         }`}
       >
         {heading}
       </h2>
       <p
         className={`text-lg leading-[1.55] ${
-          navy ? "text-[#d5e4ef]" : "text-[#2c3d50]"
+          navy ? "text-[#d5e4ef]" : ocean ? "text-white" : "text-[#2c3d50]"
         }`}
       >
         {body}
@@ -76,7 +83,9 @@ export default function StepSection({
               className={`relative text-[17px] leading-[1.45] py-2 pl-7 before:content-[''] before:absolute before:left-0 before:top-3.5 before:w-3 before:h-3 before:rounded-full ${
                 navy
                   ? "text-[#d5e4ef] before:bg-teal"
-                  : "text-[#243447] before:bg-success"
+                  : ocean
+                    ? "text-white before:bg-white"
+                    : "text-[#243447] before:bg-success"
               }`}
             >
               {b}

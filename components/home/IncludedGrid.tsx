@@ -1,5 +1,4 @@
 import {
-  Receipt,
   MessageSquare,
   TrendingUp,
   ClipboardCheck,
@@ -11,7 +10,6 @@ import {
 import FadeIn from "./FadeIn";
 
 const items = [
-  { title: "Billing and invoicing", Icon: Receipt },
   { title: "AI staff assistant", Icon: MessageSquare },
   { title: "Predictive enrollment", Icon: TrendingUp },
   { title: "Enrollment intake and e-sign", Icon: ClipboardCheck },

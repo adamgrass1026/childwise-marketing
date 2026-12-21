@@ -5,6 +5,13 @@ import Image from "next/image";
 
 const VIEWS = [
   {
+    key: "schedule",
+    label: "Staff schedule",
+    src: "/images/schedule-room-week-nosidebar.png",
+    alt: "ChildWise room week with children's attendance times and staff shifts",
+    contain: false,
+  },
+  {
     key: "observations",
     label: "Observations",
     src: "/images/observations-review-drafts-nosidebar.png",
@@ -12,18 +19,11 @@ const VIEWS = [
     contain: false,
   },
   {
-    key: "assistant",
-    label: "Staff assistant",
-    src: "/images/staff-assistant-answer-nosidebar.png",
-    alt: "Staff assistant answering a licensing question",
+    key: "enrollment",
+    label: "Enrollment forecasting",
+    src: "/images/enrollment-forecast-nosidebar.png",
+    alt: "Enrollment forecast with projected openings for every room",
     contain: false,
-  },
-  {
-    key: "teacher-mobile",
-    label: "Teacher schedule",
-    src: "/images/teacher-schedule-mobile-clean.png",
-    alt: "Teacher's weekly schedule on a phone",
-    contain: true,
   },
 ];
 
@@ -80,7 +80,7 @@ export default function HeroShowcase() {
           if (!frameRef.current?.contains(e.relatedTarget as Node))
             setPaused(false);
         }}
-        className="relative aspect-[1502/971] w-full rounded-[18px] border border-[#e4eef6] shadow-[0_24px_60px_rgba(13,27,42,.14)] overflow-hidden bg-white min-[1280px]:w-[calc(100%+72px)] min-[1280px]:max-w-none"
+        className="relative aspect-[1502/971] w-full rounded-[18px] border border-white/[.12] shadow-[0_24px_60px_rgba(0,0,0,.45)] overflow-hidden bg-white min-[1280px]:w-[calc(100%+72px)] min-[1280px]:max-w-none"
       >
         {VIEWS.map((v, i) => (
           <Image
@@ -111,15 +111,15 @@ export default function HeroShowcase() {
             onClick={() => pick(i)}
             className={`relative pb-1.5 font-heading font-semibold text-sm bg-transparent border-0 cursor-pointer border-b-2 ${
               i === active
-                ? "text-primary border-primary"
-                : "text-[#3d4f63] border-transparent"
+                ? "text-teal border-teal"
+                : "text-[#9fb3c6] border-transparent"
             }`}
           >
             {v.label}
             {i === active && !reduced && (
               <span
                 key={`${active}-${cycle}`}
-                className="absolute left-0 -bottom-0.5 h-0.5 bg-primary showcase-progress"
+                className="absolute left-0 -bottom-0.5 h-0.5 bg-teal showcase-progress"
                 style={{ animationPlayState: paused ? "paused" : "running" }}
                 aria-hidden="true"
               />
